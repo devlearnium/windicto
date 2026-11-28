@@ -1,30 +1,29 @@
-# 🎙️ WinDicto — Minimalist Floating Voice Recorder for Windows
+# 🎙️ WinDicto — Минималистичный плавающий диктофон для Windows
 
-A sleek, borderless floating voice recorder widget for Windows that stays always-on-top, featuring one-click recording, a live audio visualizer, MP3 compression, and a quick settings menu.
+Компактный безрамочный виджет диктофона поверх всех окон с функцией записи в один клик, живой визуализацией, сжатием в MP3 и настройками.
 
-## ✨ Features
-* **One-Click Recording:** Start and stop/save with a single click.
-* **Real-Time Visualizer:** Live waveform bars reacting to speech.
-* **Floating Widget:** Borderless, drag-and-drop, always-on-top.
-* **Compact MP3:** Space-saving format with crisp quality.
-* **Quick Settings (`⚙`):** Choose microphone, adjust gain (50%–300%), and set output folders.
+## ✨ Возможности
+* **Запись в один клик:** Быстрый старт и сохранение.
+* **Живой визуализатор:** Динамическая волна звука.
+* **Плавающее окно:** Всегда поверх остальных окон.
+* **MP3-сжатие:** Экономия места при хорошем качестве.
+* **Настройки (`⚙`):** Выбор микрофона, усиление (50%–300%), папки сохранения.
 
-## 📥 Download & Run
-1. Visit the **[Releases](https://github.com)** page and download `WinDicto.exe`.
-2. Run the executable directly (bypass Windows SmartScreen via *More info -> Run anyway* if unsigned).
+## 📥 Скачивание и запуск
+1. Скачайте **`WinDicto_rus_.exe`** по ссылке на **[Последний релиз](https://github.com)** (или на странице **[Releases](https://github.com)**).
+2. Запустите файл (при предупреждении Windows SmartScreen нажмите *Подробнее → Выполнить в любом случае*).
 
-## 🛠️ Developer Setup & Build
-1. Clone the repo and install dependencies:
+## 🛠️ Сборка для разработчиков
+1. Клонируйте репозиторий и установите зависимости:
    ```bash
    git clone https://github.com
    cd windicto
    pip install -r requirements.txt
    ```
-2. Run or build the app:
+2. Соберите проект:
    ```bash
-   python recorder.py
-   python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter --name="WinDicto" recorder.py
+   python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter --name="WinDicto_rus_" recorder.py
    ```
 
-## 📄 License
-Licensed under the **GPL-3.0 License** (see [LICENSE](LICENSE)).
+## 📄 Лицензия
+Распространяется под лицензией **GPL-3.0** (см. [LICENSE](LICENSE)).
