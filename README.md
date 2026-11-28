@@ -1,45 +1,30 @@
-# 🎙️ Minimalist Floating Voice Recorder for Windows
+# 🎙️ WinDicto — Minimalist Floating Voice Recorder for Windows
 
-A sleek, borderless floating voice recorder widget for Windows that stays always-on-top. Record audio with a single click and automatically save it in a compact, high-quality **MP3** format.
+A sleek, borderless floating voice recorder widget for Windows that stays always-on-top, featuring one-click recording, a live audio visualizer, MP3 compression, and a quick settings menu.
 
 ## ✨ Features
-* **One-Click Recording:** Click the circle to start recording, click again to stop and save instantly.
-* **Real-Time Audio Visualizer:** Live voice waveform bars react smoothly to your speech while recording.
-* **Borderless Floating Widget:** Drag and place it anywhere on your screen; stays always-on-top over other windows.
-* **Compact MP3 Format:** Recordings take 5–7x less storage space than raw WAV while preserving crisp audio quality and universal compatibility.
-* **Quick Settings Menu (`⚙`):** Select your input microphone, adjust microphone gain/sensitivity (50%–300%), and choose a custom output folder (settings are saved automatically).
+* **One-Click Recording:** Start and stop/save with a single click.
+* **Real-Time Visualizer:** Live waveform bars reacting to speech.
+* **Floating Widget:** Borderless, drag-and-drop, always-on-top.
+* **Compact MP3:** Space-saving format with crisp quality.
+* **Quick Settings (`⚙`):** Choose microphone, adjust gain (50%–300%), and set output folders.
 
----
+## 📥 Download & Run
+1. Visit the **[Releases](https://github.com)** page and download `WinDicto.exe`.
+2. Run the executable directly (bypass Windows SmartScreen via *More info -> Run anyway* if unsigned).
 
-## 📥 Download & Run (For Users)
-
-1. Go to the **[Releases](../../releases)** page on the right and download **`Диктофон.exe`** (or `VoiceRecorder.exe`).
-2. Double-click the downloaded file to launch it—no installation required.
-
-> **Note:** On first launch, Windows SmartScreen may show a warning because the executable is not signed with a paid developer certificate. Click **"More info"** → **"Run anyway"** to proceed.
-
----
-
-## 🛠️ Run from Source & Build `.exe` (For Developers)
-
-1. Clone the repository and navigate to the project folder:
+## 🛠️ Developer Setup & Build
+1. Clone the repo and install dependencies:
    ```bash
    git clone https://github.com
-   cd YOUR_REPOSITORY
-   ```
-
-2. Install the required dependencies:
-   ```bash
+   cd windicto
    pip install -r requirements.txt
    ```
-
-3. Run the application:
+2. Run or build the app:
    ```bash
    python recorder.py
+   python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter --name="WinDicto" recorder.py
    ```
 
-4. Build a standalone `.exe` file:
-   ```bash
-   python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter --name="VoiceRecorder" recorder.py
-   ```
-   The compiled executable will be generated inside the `dist/` folder.
+## 📄 License
+Licensed under the **GPL-3.0 License** (see [LICENSE](LICENSE)).
